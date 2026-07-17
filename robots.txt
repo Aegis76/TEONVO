@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /*?*utm_
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://teonvo.com/sitemap.xml
